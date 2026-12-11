@@ -1,5 +1,7 @@
 # MCSR Ranked Website
 
+## This is 99% VIBE coded so if u want to leave, LEAVE rn
+
 Next.js frontend for [MCSR Ranked](https://mcsrranked.com/) leaderboards, player profiles, matches, and community stats. API routes proxy the official API so your key stays on the server.
 
 ## Setup
